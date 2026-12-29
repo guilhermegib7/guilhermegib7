@@ -14,8 +14,9 @@ Atualmente trabalho na **Softmarketing**. Gosto de aprender tecnologia na práti
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-**Banco de Dados**
+**Banco de Dados & Cloud**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 **Front-end**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -34,13 +35,14 @@ Atualmente trabalho na **Softmarketing**. Gosto de aprender tecnologia na práti
 
 * **Bessa Veículos** — Plataforma web com vitrine de veículos e painel de gestão interno (ERP), desenvolvida com HTML, CSS, JavaScript, Node.js e MySQL.
 * **Norte a Sul** — E-commerce de marca de roupas com identidade visual regional e animações de rolagem.
-* **Modelagem de Bancos de Dados** — Projetos acadêmicos de modelagem relacional e scripts DDL/DML em MySQL (*Hotel Saint Germain* e *Jardim Botânico*).
+* **Modelagem de Bancos de Dados** — Projetos acadêmicos de modelagem relacional e scripts DDL/DML em MySQL (*Hotel Saint Germain*, *Jardim Botânico* e *Coworking Pinhão Hub*).
 
 ---
 
 ### 📚 Estudos Atuais
 
 * **Java** — Fundamentos, lógica e orientação a objetos.
+* **AWS** — Fundamentos de computação em nuvem.
 * **SQL / MySQL** — Consultas, modelagem relacional e integração com aplicações back-end.
 
 ---
@@ -58,18 +60,3 @@ Atualmente trabalho na **Softmarketing**. Gosto de aprender tecnologia na práti
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilhermegib7)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/guilhermegib7)
-
-<!--
-**guilhermegib7/guilhermegib7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
